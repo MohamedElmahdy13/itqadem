@@ -1,0 +1,10 @@
+.accordion-wrapper {
+  border-radius: 0.4rem;
+  border: 1px solid var(--surface-border);
+}
+
+:host {
+  ::ng-deep .p-accordion-content {
+    padding-block: 1rem;
+  }
+}

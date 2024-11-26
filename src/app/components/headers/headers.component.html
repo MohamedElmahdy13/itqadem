@@ -1,0 +1,15 @@
+<ng-container [ngSwitch]="level">
+  <div *ngSwitchCase="1" class="primary__header">
+    <h1>{{ text }}</h1>
+    <p *ngIf="description">{{ description }}</p>
+  </div>
+  <div *ngSwitchCase="2" class="secondary__header">
+    <h2>{{ text }}</h2>
+    <p *ngIf="description">{{ description }}</p>
+  </div>
+
+  <div class="third__header" *ngSwitchCase="3">
+    <h3>{{ text }}</h3>
+    <p *ngIf="description">{{ description }}</p>
+  </div>
+</ng-container>

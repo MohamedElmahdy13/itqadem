@@ -1,0 +1,122 @@
+<div class="signup">
+  <div class="grid nesetgrid">
+    <div class="col-7 signup__wrapper">
+      <div class="signup__form">
+        <div class="signup__header mb-5">
+          <h1>Sign up</h1>
+        </div>
+        <div class="formgrid grid row-gap-4">
+          <div class="field col-12 md:col-6">
+            <app-input
+              [inputConfig]="{
+                inputType: 'text',
+                label: 'User Name',
+                iconsConfig: {
+                  position: 'right',
+                  styleClass: 'pi pi-search'
+                }
+              }"
+            ></app-input>
+          </div>
+          <div class="field col-12 md:col-6">
+            <app-input
+              [inputConfig]="{
+              inputType: 'number',
+              label: 'phone number',
+
+            }"
+            ></app-input>
+          </div>
+          <div class="field col-12 md:col-6">
+            <app-input
+              [inputConfig]="{
+                inputType: 'text',
+                label: 'First Name',
+
+              }"
+            ></app-input>
+          </div>
+          <div class="field col-12 md:col-6">
+            <app-input
+              [inputConfig]="{
+                inputType: 'text',
+                label: 'Last Name',
+
+              }"
+            ></app-input>
+          </div>
+          <div class="field col-12 md:col-6">
+            <app-select></app-select>
+          </div>
+          <div class="field col-12 md:col-6">
+            <app-input-date></app-input-date>
+          </div>
+
+          <div class="field col-12 md:col-6">
+            <app-input
+              [inputConfig]="{
+                inputType: 'email',
+                label: 'User email',
+
+              }"
+            ></app-input>
+          </div>
+          <div class="field col-12 md:col-6">
+            <app-input
+              [inputConfig]="{
+                inputType: 'password',
+                label: 'User password',
+              }"
+            ></app-input>
+          </div>
+          <div class="field col-12 md:col-6">
+            <app-input
+              [inputConfig]="{
+                inputType: 'password',
+                label: 'Confirm password',
+              }"
+            ></app-input>
+          </div>
+          <div class="field col-12">
+            <app-checkbox
+              [inputConfig]="{
+                label:
+                  'By signing up, you agree to our Terms of Use and Privacy Policy. with links of course',
+                value: true,
+                inputId: 'rememberMe'
+              }"
+            ></app-checkbox>
+          </div>
+          <div class="field col-12">
+            <app-button
+              [buttonConfig]="{
+                label: 'sign in',
+                color: 'info',
+                size: 'small'
+              }"
+              [styleOptions]="{ width: '100%' }"
+            >
+            </app-button>
+          </div>
+        </div>
+
+        <div class="signup__footer">
+          <div class="">
+            <span>Already have an account? </span>
+            <a routerLink="/auth/">Log In</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-5 signup__background h-100">
+      <div class="signup__content">
+        <div>
+          <img src="assets/images/Etqadem_Logo.svg" alt="Etqadem logo" />
+        </div>
+
+        <p class="copy">copyrights © 2020Itqadem. All Rights Reserved.</p>
+      </div>
+    </div>
+  </div>
+</div>

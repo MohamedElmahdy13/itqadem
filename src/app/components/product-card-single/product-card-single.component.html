@@ -1,0 +1,42 @@
+<a [routerLink]="['/products/test']" class="product">
+  <div class="product__img-box">
+    <img src="assets/images/video-blog.png" alt="" />
+  </div>
+
+  <div class="product__content">
+    <div class="product__details">
+      <div class="product__title">
+        <h5 class="product__name">title course 5</h5>
+      </div>
+      <div class="product__price">
+        <p>700 $</p>
+      </div>
+
+      <div class="product__desc">
+        Cellular uptakeplays an essential role in drug bioactivity, for example,
+        and accumulation of drugs into cancer cells are crucial for the
+        therapeutic ...
+      </div>
+      <div class="product__rating">
+        <app-rating-stars></app-rating-stars>
+      </div>
+    </div>
+
+    <div class="product__btns">
+      <app-button
+        [buttonConfig]="{
+          label: 'click',
+          color: 'info',
+          size: 'small'
+        }"
+      />
+      <app-button
+        [buttonConfig]="{
+          label: 'click',
+          color: 'info',
+          size: 'small'
+        }"
+      />
+    </div>
+  </div>
+</a>

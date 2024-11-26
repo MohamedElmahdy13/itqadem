@@ -1,0 +1,5 @@
+@use '../../../../../assets/scss/abstract/mixins' as mixins;
+
+.product-details {
+  @include mixins.toRem(padding-block, 70);
+}

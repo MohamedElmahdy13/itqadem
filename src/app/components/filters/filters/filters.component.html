@@ -1,0 +1,37 @@
+<div class="grid">
+  <div class="col-12">
+    <app-filter-category>
+      <app-filter-type></app-filter-type>
+      <app-filter-type></app-filter-type>
+      <app-filter-type></app-filter-type>
+      <app-filter-type></app-filter-type>
+      <app-filter-type></app-filter-type>
+      <app-filter-type></app-filter-type>
+      <app-filter-type
+        [configs]="{
+        label: 'hello',
+        category:'mens',
+        value: 'test',}"
+      ></app-filter-type>
+    </app-filter-category>
+  </div>
+  <div class="col-12">
+    <app-filter-category>
+      <app-filter-type></app-filter-type>
+      <app-filter-type></app-filter-type>
+      <app-filter-type></app-filter-type>
+    </app-filter-category>
+  </div>
+
+  <div class="col-12">
+    <app-filter-category>
+      <app-filter-rating></app-filter-rating>
+    </app-filter-category>
+  </div>
+
+  <div class="col-12">
+    <app-filter-category>
+      <app-filter-price></app-filter-price>
+    </app-filter-category>
+  </div>
+</div>

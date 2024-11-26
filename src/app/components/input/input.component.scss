@@ -1,0 +1,17 @@
+input {
+  width: 100%;
+}
+
+:host {
+  ::ng-deep .p-component {
+    display: block;
+    width: 100%;
+  }
+  ::ng-deep .p-inputwrapper {
+    display: block;
+    width: 100%;
+  }
+  // ::ng-deep .p-component {
+  //   width: 100%;
+  // }
+}

@@ -1,0 +1,17 @@
+<div class="card">
+  <p-panel
+    [toggleable]="true"
+    expandIcon="pi pi-angle-up"
+    collapseIcon="pi pi-angle-down"
+    [collapsed]="bol"
+
+  >
+    <ng-template pTemplate="header">
+      <div class="flex align-items-center gap-2" (click)="bol = !bol">
+        <span [className]="header.icon"></span>
+        <span class="font-bold"> {{ header.title }} </span>
+      </div>
+    </ng-template>
+    <ng-content #content></ng-content>
+  </p-panel>
+</div>

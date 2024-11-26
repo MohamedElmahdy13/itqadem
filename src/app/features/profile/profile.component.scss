@@ -1,0 +1,10 @@
+@use '../../../assets/scss/abstract/mixins' as mixins;
+
+
+.profile__content {
+  height: 100vh;
+  background: var(--color-white);
+  // @include toRem(padding, 24);
+  @include mixins.toRem(border-radius, 8);
+  box-shadow: 0px 2px 4px 0px #0000001a;
+}

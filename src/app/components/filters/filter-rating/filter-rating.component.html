@@ -1,0 +1,86 @@
+<div class="grid">
+  <div class="col-12">
+    <div class="flex align-items-center gap-3">
+      <p-checkbox
+        [value]="5 + ''"
+        inputId="ny"
+        [(ngModel)]="localInputValue"
+        (ngModelChange)="onInputChange()"
+      />
+      <app-rating-stars
+        [configs]="{
+          count: 5,
+          isDisabled: true
+        }"
+      ></app-rating-stars>
+    </div>
+  </div>
+  <div class="col-12">
+    <div class="flex align-items-center gap-3">
+      <p-checkbox
+        [value]="4 + ''"
+        inputId="ny"
+        [(ngModel)]="localInputValue"
+        (ngModelChange)="onInputChange()"
+        inputId="ny"
+      />
+      <app-rating-stars
+        [configs]="{
+          count: 4,
+          isDisabled: true
+        }"
+      ></app-rating-stars>
+    </div>
+  </div>
+  <div class="col-12">
+    <div class="flex align-items-center gap-3">
+      <p-checkbox
+        [value]="3 + ''"
+        inputId="ny"
+        [(ngModel)]="localInputValue"
+        (ngModelChange)="onInputChange()"
+        inputId="ny"
+      />
+      <app-rating-stars
+        [configs]="{
+          count: 3,
+          isDisabled: true
+        }"
+      ></app-rating-stars>
+    </div>
+  </div>
+  <div class="col-12">
+    <div class="flex align-items-center gap-3">
+      <p-checkbox
+        [value]="2 + ''"
+        inputId="ny"
+        [(ngModel)]="localInputValue"
+        (ngModelChange)="onInputChange()"
+        inputId="ny"
+      />
+      <app-rating-stars
+        [configs]="{
+          count: 2,
+          isDisabled: true
+        }"
+      ></app-rating-stars>
+    </div>
+  </div>
+  <div class="col-12">
+    <div class="flex align-items-center gap-3">
+      <p-checkbox
+        [value]="1 + ''"
+        inputId="ny"
+        [(ngModel)]="localInputValue"
+        (ngModelChange)="onInputChange()"
+        inputId="ny"
+      />
+      <app-rating-stars
+        [configs]="{
+          count: 1,
+          isDisabled: true
+        }"
+      ></app-rating-stars>
+    </div>
+  </div>
+</div>

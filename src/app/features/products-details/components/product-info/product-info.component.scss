@@ -1,0 +1,21 @@
+.product__tag {
+  color: var(--color-white);
+  border: 0.1rem solid var(--color-primary);
+  background-color: var(--color-primary);
+  padding: 0.5rem 0.5rem;
+  border-radius: 0.2rem;
+  p {
+    margin: 0;
+  }
+}
+
+.product__price {
+  font-size: 2.25rem;
+  color: var(--color-primary);
+}
+
+::ng-deep {
+  .p-rating .p-rating-item.p-rating-item-active .p-rating-icon {
+    color: var(--color-primary);
+  }
+}

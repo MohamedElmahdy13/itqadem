@@ -1,0 +1,99 @@
+<ng-container *ngIf="inputConfig">
+  <ng-container [ngSwitch]="inputConfig.inputType">
+    <!-- Text Input with Icon -->
+    <ng-container *ngSwitchCase="'text'">
+      <p-iconField
+        *ngIf="inputConfig.iconsConfig"
+        [iconPosition]="inputConfig.iconsConfig.position"
+      >
+        <p-floatLabel>
+          <input pInputText />
+          <p-inputIcon
+            [styleClass]="inputConfig.iconsConfig.styleClass"
+          ></p-inputIcon>
+          <label>{{ inputConfig.label }}</label>
+        </p-floatLabel>
+      </p-iconField>
+      <ng-container *ngIf="!inputConfig.iconsConfig">
+        <p-floatLabel>
+          <input pInputText />
+          <label>{{ inputConfig.label }}</label>
+        </p-floatLabel>
+      </ng-container>
+    </ng-container>
+
+    <!-- Number Input with Icon -->
+    <ng-container *ngSwitchCase="'number'">
+      <p-iconField
+        *ngIf="inputConfig.iconsConfig"
+        [iconPosition]="inputConfig.iconsConfig.position"
+      >
+        <p-floatLabel>
+          <p-inputNumber inputId="integeronly" />
+          <p-inputIcon
+            [styleClass]="inputConfig.iconsConfig.styleClass"
+          ></p-inputIcon>
+          <label>{{ inputConfig.label }}</label>
+        </p-floatLabel>
+      </p-iconField>
+      <ng-container *ngIf="!inputConfig.iconsConfig">
+        <p-floatLabel>
+          <p-inputNumber inputId="integeronly" />
+          <label>{{ inputConfig.label }}</label>
+        </p-floatLabel>
+      </ng-container>
+    </ng-container>
+
+    <!-- Add cases for other input types -->
+
+    <ng-container *ngSwitchCase="'password'">
+      <p-iconField
+        *ngIf="inputConfig.iconsConfig"
+        [iconPosition]="inputConfig.iconsConfig.position"
+      >
+        <p-floatLabel>
+          <p-password [toggleMask]="true" styleClass="input-password" />
+          <p-inputIcon
+            [styleClass]="inputConfig.iconsConfig.styleClass"
+          ></p-inputIcon>
+          <label>{{ inputConfig.label }}</label>
+        </p-floatLabel>
+      </p-iconField>
+      <ng-container *ngIf="!inputConfig.iconsConfig">
+        <p-floatLabel>
+          <p-password [toggleMask]="true" styleClass="input-password" />
+          <label>{{ inputConfig.label }}</label>
+        </p-floatLabel>
+      </ng-container>
+    </ng-container>
+
+    <ng-container *ngSwitchCase="'email'">
+      <p-iconField
+        *ngIf="inputConfig.iconsConfig"
+        [iconPosition]="inputConfig.iconsConfig.position"
+      >
+        <p-floatLabel>
+          <input pInputText type="email" />
+          <p-inputIcon
+            [styleClass]="inputConfig.iconsConfig.styleClass"
+          ></p-inputIcon>
+          <label>{{ inputConfig.label }}</label>
+        </p-floatLabel>
+      </p-iconField>
+      <ng-container *ngIf="!inputConfig.iconsConfig">
+        <p-floatLabel>
+          <input pInputText type="email" />
+          <label>{{ inputConfig.label }}</label>
+        </p-floatLabel>
+      </ng-container>
+    </ng-container>
+
+    <ng-container *ngSwitchDefault>
+      <!-- Handle unsupported input types -->
+      <p-floatLabel>
+        <input pInputText />
+        <label>Unsupported Input</label>
+      </p-floatLabel>
+    </ng-container>
+  </ng-container>
+</ng-container>

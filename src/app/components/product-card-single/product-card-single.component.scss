@@ -1,0 +1,62 @@
+@use '../../../assets/scss/abstract/mixins' as mixins;
+
+
+
+* {
+  margin: 0;
+}
+.product {
+  border-radius: 1rem;
+  background: var(--color-white);
+  box-shadow: var(--box-shadow);
+  display: flex;
+  gap: 1rem;
+
+  &:hover .product__img-box img {
+    transform: scale(1.1);
+  }
+
+  .product__img-box {
+    @include mixins.toRem(height, 176);
+    @include mixins.toRem(width, 176);
+    overflow: hidden;
+    img {
+      @include mixins.toRem(height, 176);
+      @include mixins.toRem(width, 176);
+      object-fit: cover;
+      display: block;
+      transition: all var(--transition-600);
+    }
+  }
+  &__content {
+    display: flex;
+    padding: 1rem;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1;
+  }
+
+  &__details {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    @include mixins.toRem(max-width, 548);
+    @include mixins.toRem(gap, 8);
+  }
+
+  &__name {
+    font-size: 1rem;
+    text-transform: capitalize;
+  }
+
+  &__desc {
+    @include mixins.toRem(font-size, 14);
+  }
+
+  &__btns {
+    display: flex;
+    flex-direction: column;
+    @include mixins.toRem(gap, 12);
+  }
+}

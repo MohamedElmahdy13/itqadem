@@ -1,0 +1,21 @@
+<div class="formgrid grid row-gap-3">
+  <div class="field col-6">
+    <app-input
+      [inputConfig]="{ inputType: 'email', label: 'Email' }"
+    ></app-input>
+  </div>
+  <div class="field col-6">
+    <app-input
+      [inputConfig]="{ inputType: 'email', label: 'Confirm Email' }"
+    ></app-input>
+  </div>
+  <div class="field col-6">
+    <app-input
+      [inputConfig]="{ inputType: 'password', label: 'Enter your password' }"
+    ></app-input>
+  </div>
+
+  <div class="col-12">
+    <app-button [buttonConfig]="{ label: 'Update' }"></app-button>
+  </div>
+</div>

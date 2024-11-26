@@ -1,0 +1,22 @@
+@use '../../../assets/scss/abstract/mixins' as mixins;
+
+:host {
+  ::ng-deep .container {
+    height: 100%;
+  }
+}
+
+.hero-section {
+  @include mixins.toRem(height, 500);
+
+  &__content {
+    height: 100%;
+    background: linear-gradient(270deg, rgba(251, 172, 24, 0) 0%, #f7aa18 100%),
+      url("/assets/images/backgrounds/traditional-macrame-arrangement-indoors 1.png");
+    @include mixins.toRem(border-radius, 8);
+  }
+  &__header {
+    @include mixins.toRem(padding-top, 96);
+    @include mixins.toRem(padding-inline-start, 48);
+  }
+}

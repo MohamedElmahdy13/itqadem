@@ -1,0 +1,8 @@
+:host {
+  ::ng-deep .p-component {
+    width: 100%;
+  }
+  ::ng-deep .p-calendar {
+    display: block;
+  }
+}

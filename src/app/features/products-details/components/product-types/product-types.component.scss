@@ -1,0 +1,16 @@
+.product-type {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  & .product__options {
+    // border-bottom: 0.1rem solid var(--color-default);
+  }
+}
+
+:host {
+  ::ng-deep .btn--option .p-button {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}

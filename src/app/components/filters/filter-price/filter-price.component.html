@@ -1,0 +1,16 @@
+<div class="grid justify-content-between column-gap-3">
+  <div class="col-4">
+    <p-inputNumber [(ngModel)]="min" currency="EGP" />
+  </div>
+  <div class="col-4">
+    <p-inputNumber [(ngModel)]="max" currency="EGP" />
+  </div>
+  <div class="col-8 mx-auto">
+    <p-slider
+      [(ngModel)]="sliderValue"
+      [min]="min"
+      [max]="max"
+      class="w-full"
+    />
+  </div>
+</div>

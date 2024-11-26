@@ -1,0 +1,93 @@
+@use '../../../assets/scss/abstract/mixins' as mixins;
+
+* {
+  margin: 0;
+  padding: 0;
+}
+.footer {
+  background-color: var(--primary-color);
+  @include mixins.toRem(border-radius, 8);
+  @include mixins.toRem(padding, 24);
+  color: var(--primary-color-text);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  @include mixins.respond(tab-port) {
+    flex-direction: column;
+    @include mixins.toRem(gap, 24);
+  }
+
+  &__header {
+    @include mixins.toRem(margin-bottom, 24);
+    img {
+      @include mixins.toRem(width, 156);
+      @include mixins.toRem(height, 48);
+    }
+    p {
+      @include mixins.toRem(font-size, 24);
+      font-weight: 500;
+    }
+  }
+
+  &__newsletter {
+    @include mixins.toRem(width, 310);
+
+    display: flex;
+    flex-direction: column;
+    @include mixins.toRem(gap, 24);
+    h5 {
+      @include mixins.toRem(font-size, 24);
+    }
+
+    p {
+      @include mixins.toRem(font-size, 18);
+    }
+  }
+  ul {
+    list-style: none;
+  }
+  &__left-side {
+    @include mixins.toRem(width, 389);
+    font-weight: 400;
+
+    display: flex;
+    flex-direction: column;
+    @include mixins.toRem(gap, 12);
+    h4 {
+      @include mixins.toRem(font-size, 20);
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    @include mixins.toRem(gap, 12);
+    li {
+      display: flex;
+      gap: 0.5rem;
+      align-items: flex-start;
+
+      @include mixins.toRem(font-size, 14);
+
+      .pi:before {
+        font-size: 1rem;
+      }
+    }
+  }
+
+  &__social-media {
+    display: flex;
+    @include mixins.toRem(gap, 24);
+
+    li {
+      [class^="icon-"] {
+        @include mixins.toRem(font-size, 40);
+      }
+    }
+  }
+
+  &__right-side {
+  }
+}

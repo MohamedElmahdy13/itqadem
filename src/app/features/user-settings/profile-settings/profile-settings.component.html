@@ -1,0 +1,34 @@
+<div class="profile__setting flex flex-column gap-3">
+  <app-accordion
+    [header]="{
+      title: 'Update Profile Data',
+      icon: ' icon-s-profile'
+    }"
+  >
+    <app-update-profile-form></app-update-profile-form>
+  </app-accordion>
+  <app-accordion
+    [header]="{
+      title: 'Update Email',
+      icon: ' icon-s-mail'
+    }"
+  >
+    <app-update-email-form></app-update-email-form>
+  </app-accordion>
+  <app-accordion
+    [header]="{
+      title: 'Update Password',
+      icon: 'icon-s-lock'
+    }"
+  >
+    <app-update-passowrd-form></app-update-passowrd-form>
+  </app-accordion>
+  <app-accordion
+    [header]="{
+      title: 'Update Address',
+      icon: 'icon-s-home'
+    }"
+  >
+    <app-update-address></app-update-address>
+  </app-accordion>
+</div>

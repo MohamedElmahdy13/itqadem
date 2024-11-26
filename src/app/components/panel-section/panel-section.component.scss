@@ -1,0 +1,9 @@
+:host {
+  ::ng-deep .p-panel.p-panel-toggleable .p-panel-header {
+    padding-block: 1rem;
+  }
+
+  ::ng-deep .p-panel .p-panel-content {
+    margin-top: 1rem;
+  }
+}

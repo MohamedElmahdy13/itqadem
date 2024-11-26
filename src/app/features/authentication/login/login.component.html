@@ -1,0 +1,78 @@
+<div class="login">
+  <div class="grid nesetgrid">
+    <div class="col-7 login__wrapper">
+      <div class="login__form">
+        <div class="login__header mb-5">
+          <h1 class="">Login</h1>
+        </div>
+        <div class="formgrid grid row-gap-2">
+          <div class="field col-12">
+            <app-input
+              [inputConfig]="{
+                inputType: 'text',
+                label: 'User Name',
+                iconsConfig: {
+                  position: 'right',
+                  styleClass: 'pi pi-search'
+                }
+              }"
+            ></app-input>
+          </div>
+          <div class="field col-12">
+            <app-input
+              [inputConfig]="{
+          inputType: 'password',
+          label: 'Password',
+
+        }"
+            ></app-input>
+          </div>
+          <div class="field col-12">
+            <app-checkbox
+              [inputConfig]="{
+                label: 'Remember me',
+                value: true,
+                inputId: 'rememberMe'
+              }"
+            ></app-checkbox>
+          </div>
+
+          <div class="field col-12">
+            <app-button
+              [buttonConfig]="{
+                label: 'sign in',
+                size: 'small'
+              }"
+              [styleOptions]="{ width: '100%' }"
+            >
+            </app-button>
+          </div>
+        </div>
+        <div class="login__footer">
+          <div class="login__forget-password">
+            <a routerLink="auth/forget">forget password</a>
+          </div>
+
+          <p class="footer__divider">Or</p>
+
+          <div
+            class="login__signup flex align-items-center justify-content-center gap-2"
+          >
+            <span>Don't have an account ?</span>
+            <a routerLink="/auth/signup">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-5 login__background h-100">
+      <div class="login__content">
+        <div>
+          <img src="assets/images/Etqadem_Logo.svg" alt="Etqadem logo" />
+        </div>
+
+        <p class="copy">copyrights © 2020Itqadem. All Rights Reserved.</p>
+      </div>
+    </div>
+  </div>
+</div>

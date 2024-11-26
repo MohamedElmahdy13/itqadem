@@ -1,0 +1,25 @@
+<p-panel
+  [toggleable]="true"
+  [(collapsed)]="collapsed"
+  expandIcon="pi pi-sort-up-fill"
+  collapseIcon="pi pi-sort-down-fill"
+>
+  <ng-template pTemplate="header">
+    <div class="flex align-items-center gap-3">
+      <span class="font-bold"> Sub Category </span>
+    </div>
+  </ng-template>
+
+  <p-scrollPanel
+    [style]="{
+      width: '100%',
+      maxHeight: '22.875rem',
+
+
+    }"
+  >
+    <div class="flex flex-column gap-2">
+      <ng-content></ng-content>
+    </div>
+  </p-scrollPanel>
+</p-panel>

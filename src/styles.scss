@@ -1,1 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
+
+@use "assets/scss/base/base.scss";
+@use "assets/scss/abstract/mixins";
+@use "assets/scss/abstract/variables";
+
+@use "primeicons/primeicons.css";
+// @import "assets/icons/style.css";

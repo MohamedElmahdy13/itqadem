@@ -1,0 +1,15 @@
+.product-details {
+  padding: 2rem 0;
+
+  &__list {
+    ul {
+      padding-inline-start: 0;
+    }
+  }
+}
+
+:host {
+  ::ng-deep * {
+    margin: 0;
+  }
+}

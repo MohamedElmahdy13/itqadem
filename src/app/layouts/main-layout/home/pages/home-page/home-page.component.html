@@ -1,0 +1,57 @@
+<app-hero-section></app-hero-section>
+<section class="categories-section">
+  <app-container>
+    <app-category-list></app-category-list>
+  </app-container>
+</section>
+
+<section class="products-list">
+  <app-container>
+    <div class="products-list__header">
+      <app-headers
+        [text]="'Newly Added Products'"
+        [description]="
+          'Lorem ipsum dolor sit amen, consectetur adipiscing elit,feugiat.'
+        "
+        [level]="2"
+      ></app-headers>
+
+      <div class="product-list__button">
+        <app-button
+          [buttonConfig]="{
+            label: 'click me',
+            color: 'primary',
+
+          }"
+        ></app-button>
+      </div>
+    </div>
+
+    <app-products-list></app-products-list>
+  </app-container>
+</section>
+<section class="products-list">
+  <app-container>
+    <div class="products-list__header">
+      <app-headers
+        [text]="'Newly Added Products'"
+        [description]="
+          'Lorem ipsum dolor sit amen, consectetur adipiscing elit,feugiat.'
+        "
+        [level]="2"
+      ></app-headers>
+
+      <div class="product-list__button">
+        <app-button
+          [buttonConfig]="{
+            label: 'click me',
+            color: 'primary',
+
+          }"
+        ></app-button>
+      </div>
+    </div>
+
+    <app-products-list></app-products-list>
+  </app-container>
+</section>

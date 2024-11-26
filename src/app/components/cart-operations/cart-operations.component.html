@@ -1,0 +1,31 @@
+<div class="cart-operations flex flex-column gap-3">
+  <div class="grid nested-grid justify-content-center align-items-center">
+    <div class="col-3">
+      <p>Quantity</p>
+    </div>
+    <div class="col-5">
+      <div class="grid align-items-center">
+        <div class="col-3">
+          <p-button icon="pi pi-plus" severity="info" size="small" />
+        </div>
+        <div class="col-3 text-center">
+          <p>0</p>
+        </div>
+        <div class="col-3">
+          <p-button icon="pi pi-minus" severity="info" size="small" />
+        </div>
+      </div>
+    </div>
+  </div>
+  <p-divider />
+  <div class="grid justify-content-center">
+    <div class="col-3">
+      <p-button
+        label="Add to cart"
+        size="small"
+        [raised]="true"
+        severity="info"
+      />
+    </div>
+  </div>
+</div>

@@ -1,0 +1,6 @@
+@use '../../../assets/scss/abstract/mixins' as mixins;
+
+
+.settings-outlet {
+  @include mixins.toRem(padding, 24);
+}

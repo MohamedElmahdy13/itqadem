@@ -1,0 +1,62 @@
+<div class="product-type">
+  <div class="grid product__options nested-grid">
+    <div class="col-12 lg:col-3 md:col-12 sm:col-12">
+      <div class="option__name">Option-1</div>
+    </div>
+    <div class="col-12 lg:col-7 md:col-12 sm:col-12">
+      <div class="grid">
+        @for (item of productTypes; track $index) {
+        <div class="col-4">
+          <p-selectButton
+            styleClass="btn--option"
+            [options]="[item]"
+            [(ngModel)]="selectedProductType"
+            (ngModelChange)="onProductTypeChange($event)"
+          />
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+  <p-divider />
+  <div class="grid product__options nested-grid">
+    <div class="col-12 lg:col-3 md:col-12 sm:col-12">
+      <div class="option__name">Option-1</div>
+    </div>
+    <div class="col-12 lg:col-7 md:col-12 sm:col-12">
+      <div class="grid">
+        @for (item of productTypes; track $index) {
+        <div class="col-4">
+          <p-selectButton
+            styleClass="btn--option"
+            [options]="[item]"
+            [(ngModel)]="selectedProductType"
+            (ngModelChange)="onProductTypeChange($event)"
+          />
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+  <p-divider />
+  <div class="grid product__options nested-grid">
+    <div class="col-12 lg:col-3 md:col-12 sm:col-12">
+      <div class="option__name">Option-1</div>
+    </div>
+    <div class="col-12 lg:col-7 md:col-12 sm:col-12">
+      <div class="grid">
+        @for (item of productTypes; track $index) {
+        <div class="col-4">
+          <p-selectButton
+            styleClass="btn--option"
+            [options]="[item]"
+            [(ngModel)]="selectedProductType"
+            (ngModelChange)="onProductTypeChange($event)"
+          />
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+</div>
+<p-divider />

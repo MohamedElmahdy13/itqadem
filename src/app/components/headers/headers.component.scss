@@ -1,0 +1,40 @@
+@use '../../../assets/scss/abstract/mixins' as mixins;
+
+
+
+* {
+  margin: 0;
+}
+.primary__header {
+  @include mixins.respond(big-desktop) {
+    @include mixins.toRem(max-width, 715);
+    @include mixins.toRem(font-size, 36);
+  }
+  h1 {
+    @include mixins.toRem(font-size, 48);
+
+    color: var(--primary-color-text);
+    font-weight: 500;
+    @include mixins.respond(tab-port) {
+      @include mixins.toRem(font-size, 30);
+    }
+  }
+}
+
+.secondary__header {
+  display: flex;
+  flex-direction: column;
+  @include mixins.toRem(gap, 8);
+  h2 {
+    @include mixins.toRem(font-size, 36);
+    @include mixins.respond(tab-port) {
+      @include mixins.toRem(font-size, 24);
+    }
+  }
+  p {
+    @include mixins.toRem(font-size, 20);
+    @include mixins.respond(tab-port) {
+      @include mixins.toRem(font-size, 14);
+    }
+  }
+}

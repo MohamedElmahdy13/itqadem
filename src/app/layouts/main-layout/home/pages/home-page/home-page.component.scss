@@ -1,0 +1,21 @@
+@use '../../../../../../assets/scss/abstract/mixins' as mixins;
+
+.products-list {
+  @include mixins.toRem(padding-block, 40);
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 3rem;
+
+    @include mixins.respond(tab-port) {
+      flex-direction: column;
+      gap: 1rem;
+    }
+  }
+}
+
+.categories-section {
+  @include mixins.toRem(padding-block, 40);
+}

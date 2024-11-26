@@ -1,0 +1,36 @@
+@use '../../../../assets/scss/abstract/mixins' as mixins;
+
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.profile-side {
+  height: 100vh;
+  background: var(--color-white);
+  @include mixins.toRem(padding, 24);
+  @include mixins.toRem(border-radius, 8);
+  box-shadow: 0px 2px 4px 0px #0000001a;
+
+  &__list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    @include mixins.toRem(font-size, 20);
+  }
+
+  &__link {
+    @include mixins.toRem(border-radius, 4);
+    background: var(--gray-200);
+    padding: 1rem;
+    display: block;
+
+    &--active {
+      background: var(--primary-color);
+      color: var(--color-white);
+    }
+  }
+}

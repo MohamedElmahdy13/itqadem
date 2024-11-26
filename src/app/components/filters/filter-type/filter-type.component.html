@@ -1,0 +1,9 @@
+<div class="flex align-items-center gap-3">
+  <p-checkbox
+    inputId="ny"
+    [(ngModel)]="localInputValue"
+    (ngModelChange)="onInputChange()"
+    [value]="configs.value"
+  />
+  <label for="ny">{{ configs.label }}</label>
+</div>
